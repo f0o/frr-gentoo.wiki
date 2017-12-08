@@ -1,1 +1,1 @@
-[![Build Status](https://semaphoreci.com/api/v1/f0o-8/frr-gentoo/branches/master/badge.svg)](https://semaphoreci.com/f0o-8/frr-gentoo)
+[![Build Status](https://travis-ci.org/f0o/frr-gentoo.svg?branch=master)](https://travis-ci.org/f0o/frr-gentoo)
